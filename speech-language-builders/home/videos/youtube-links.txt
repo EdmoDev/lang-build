@@ -1,0 +1,5 @@
+YouTube videos from home page
+NOTE: YouTube requires authentication to download. Save these URLs manually.
+
+https://www.youtube.com/watch?v=noe-ZL-C7XE (Children's Program promo)
+https://www.youtube.com/watch?v=Bvp5UoIBMTY (Adult Program promo)

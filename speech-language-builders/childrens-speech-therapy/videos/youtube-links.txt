@@ -1,0 +1,4 @@
+YouTube videos from childrens-speech-therapy page
+NOTE: YouTube requires authentication to download. Save these URLs manually.
+
+https://www.youtube.com/watch?v=KSVzkSHLk4o (Children's therapy demo)

@@ -1,0 +1,4 @@
+YouTube videos from social-connections-clinic page
+NOTE: YouTube requires authentication to download. Save these URLs manually.
+
+https://www.youtube.com/watch?v=tPRo5bBsdns (Social Connections Clinic promo)

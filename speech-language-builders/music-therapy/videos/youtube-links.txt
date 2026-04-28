@@ -1,0 +1,5 @@
+YouTube videos from music-therapy page
+NOTE: YouTube requires authentication to download. Save these URLs manually.
+
+https://www.youtube.com/watch?v=hegeuw03MVs (Music therapy 1)
+https://www.youtube.com/watch?v=tYFJQfdTJ8I (Music therapy 2)
